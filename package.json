@@ -35,7 +35,7 @@
     "hexo-theme-shokax": "^0.4.22",
     "hexo-util": "3.3.0",
     "instantsearch.js": "4.74.1",
-    "js-yaml": "4.1.0",
+    "js-yaml": "5.6.1",
     "katex": "0.16.11",
     "mouse-firework": "0.0.6",
     "quicklink": "2.3.0",
