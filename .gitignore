@@ -1,0 +1,18 @@
+# dependencies
+node_modules/
+
+# generated site and Hexo caches
+public/
+shokaxTemp/
+db.json
+
+# deployment worktree (generated HTML is pushed separately to SENK001.github.io)
+.deploy_git/
+
+# theme is linked from node_modules by Hexo (see package.json)
+themes/shokax
+
+# local tooling
+*.log
+.DS_Store
+Thumbs.db
