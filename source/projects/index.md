@@ -79,6 +79,6 @@ Chrome 新标签页扩展（Manifest V3）：实时时钟、Open-Meteo 天气、
 
 ## 本站
 
-这个博客本身：Hexo 7 + ShokaX，源文件在本地用 Git 管理并发布到 [SENK001.github.io](https://github.com/SENK001/SENK001.github.io)。
+这个博客本身：Hexo 7 + ShokaX。源文件在 [SENK001/blog](https://github.com/SENK001/blog)，构建后发布到 [SENK001.github.io](https://github.com/SENK001/SENK001.github.io)。
 
 `Hexo` · `ShokaX` · `Markdown`
