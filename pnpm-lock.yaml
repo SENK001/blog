@@ -55,16 +55,16 @@ importers:
         version: 2.0.0
       hexo-renderer-multi-next-markdown-it:
         specifier: ^0.2.1
-        version: 0.2.1(typescript@5.6.2)
+        version: 0.2.1(supports-color@7.2.0)(typescript@5.6.2)
       hexo-renderer-pug:
         specifier: 3.0.0
         version: 3.0.0
       hexo-renderer-stylus:
         specifier: ^3.0.0
-        version: 3.0.1
+        version: 3.0.1(supports-color@7.2.0)
       hexo-server:
         specifier: ^3.0.0
-        version: 3.0.0
+        version: 3.0.0(supports-color@7.2.0)
       hexo-theme-landscape:
         specifier: ^1.0.0
         version: 1.0.0
@@ -75,8 +75,8 @@ importers:
         specifier: 3.3.0
         version: 3.3.0
       instantsearch.js:
-        specifier: 4.74.1
-        version: 4.74.1(algoliasearch@5.5.3)
+        specifier: 5.0.1
+        version: 5.0.1(algoliasearch@5.5.3)
       js-yaml:
         specifier: 4.1.0
         version: 4.1.0
@@ -594,6 +594,9 @@ packages:
     engines: {node: '>=16.3.0'}
     hasBin: true
 
+  '@swc/helpers@0.5.18':
+    resolution: {integrity: sha512-TXTnIcNJQEKwThMMqBXsZ4VGAza6bvN4pa41Rkqoio6QBKMvo+5lexeTMScGCIxtzgQJzElcvIltani+adC5PQ==}
+
   '@tootallnate/quickjs-emscripten@0.23.0':
     resolution: {integrity: sha512-C5Mc6rdnsaJDjO3UpGW/CQTHtCKaYlScZTly4JIu97Jxo/odCiH0ITnDXSJPTOrEKk/ycSZ0AOgTmkDtkOsvIA==}
 
@@ -745,15 +748,15 @@ packages:
     resolution: {integrity: sha512-H0TSyFNDMomMNJQBn8wFV5YC/2eJ+VXECwOadZJT554xP6cODZHPX3H9QMQECxvrgiSOP1pHjy1sMWQVYJOUOA==}
     engines: {node: '>= 14'}
 
-  algoliasearch-helper@3.22.5:
-    resolution: {integrity: sha512-lWvhdnc+aKOKx8jyA3bsdEgHzm/sglC4cYdMG4xSQyRiPLJVJtH/IVYZG3Hp6PkTEhQqhyVYkeP9z2IlcHJsWw==}
-    peerDependencies:
-      algoliasearch: '>= 3.1 < 6'
-
   algoliasearch-helper@3.24.2:
     resolution: {integrity: sha512-vBw/INZDfyh/THbVeDy8On8lZqd2qiUAHde5N4N1ygL4SoeLqLGJ4GHneHrDAYsjikRwTTtodEP0fiXl5MxHFQ==}
     peerDependencies:
       algoliasearch: '>= 3.1 < 6'
+
+  algoliasearch-helper@4.0.1:
+    resolution: {integrity: sha512-MsXkBx94ov1Opp+Nu7P/TKkiAPSE5rWZUoM5Erfkk3gvz7LMVvY80WrdTLYfkcQhpYb01k15kHn27tzpvfEK1A==}
+    peerDependencies:
+      algoliasearch: '>= 4 < 6'
 
   algoliasearch@4.20.0:
     resolution: {integrity: sha512-y+UHEjnOItoNy0bYO+WWmLWBlPwDjKHW6mNHrPi0NkuhpQOOEbrkwQH/wgKFDLh7qlKjzoKeiRtlpewDPDG23g==}
@@ -1415,21 +1418,24 @@ packages:
   inherits@2.0.4:
     resolution: {integrity: sha512-k/vGaX4/Yla3WzyMCvTQOXYeIHvqOKtnqBduzTHpzpQZzAskKMhZ2K+EnBiSM9zGSoIFeMpXKxa4dYeZIQqewQ==}
 
+  instantsearch-core@1.0.1:
+    resolution: {integrity: sha512-PO8sPxsnOwf8mVYJfBGq62hllvCJ/QuMN6k83dXzxZm2k8LHRzBmH6FBthlKqqgtIEoK9m3ekifzZrJ//Iugrw==}
+
   instantsearch-ui-components@0.11.1:
     resolution: {integrity: sha512-ZqUbJYYgObQ47J08ftXV1KNC1vdEoiD4/49qrkCdW46kRzLxLgYXJGuEuk48DQwK4aBtIoccgTyfbMGfcqNjxg==}
 
-  instantsearch-ui-components@0.9.0:
-    resolution: {integrity: sha512-ugQ+XdPx3i3Sxu+woRo6tPE0Fz/kWd4KblTUfZD1TZZBsm/8qFvcbg5dVBDvXX9v7ntoyugXCzC/XCZMzrSkig==}
-
-  instantsearch.js@4.74.1:
-    resolution: {integrity: sha512-PUHvuwzkA6SA52SFCYw5ubVU4ydw+/JGsDnlYXQSRKWXfpy4R99f3R4NmVR/69v0yIprIE8sq03dWeILjaAZ7Q==}
-    peerDependencies:
-      algoliasearch: '>= 3.1 < 6'
+  instantsearch-ui-components@1.0.1:
+    resolution: {integrity: sha512-53k6e/7mN8daIFuG1vuvDyTmvTnJOcbJoh19npRepdznuGH5zd0qYYvJGl/eaL/L6MqM3xearQn238Fc9yB7Ug==}
 
   instantsearch.js@4.78.0:
     resolution: {integrity: sha512-MLQl9F7/7Id1VlU4VTtKR88yADWGVk+CBoNkKi3wZjfxhblnLIXdZHfb6v/l6XHShTp+10JDny17Nl+jpTkxkw==}
     peerDependencies:
       algoliasearch: '>= 3.1 < 6'
+
+  instantsearch.js@5.0.1:
+    resolution: {integrity: sha512-YgkOuRd6VT+qml3WoMzytEG26oB/rrQZ7XUgHAiMHenD4Qk7rXzv+xD7gMk5dKu6zlVsWGsTW3A0UJvBndDmWw==}
+    peerDependencies:
+      algoliasearch: '>= 4 < 6'
 
   ip-address@9.0.5:
     resolution: {integrity: sha512-zHtQzGojZXTwZTHQqra+ETKd4Sn3vgi7uBmlPoXVWZqYvuKmtI0l/VZTjqGmJY9x88GGOaZ9+G9ES8hC4T4X8g==}
@@ -2181,6 +2187,9 @@ packages:
   tslib@2.7.0:
     resolution: {integrity: sha512-gLXCKdN1/j47AiHiOkJN69hJmcbGTHI0ImLmbYLHykhgeN0jVGola9yVjFgzCUklsZQMW55o+dW7IXv3RCXDzA==}
 
+  tslib@2.9.1:
+    resolution: {integrity: sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==}
+
   twikoo@1.6.39:
     resolution: {integrity: sha512-gWM+gtZlHnlkGHL4ycQN1vLLuRxALwDrLVGcEOgkbKU3WX9qYf9zz/fFxbqCGvB/LTZLRuhLAc3EuwCtBI7VNQ==}
 
@@ -2715,17 +2724,21 @@ snapshots:
 
   '@jridgewell/sourcemap-codec@1.5.0': {}
 
-  '@puppeteer/browsers@1.9.1':
+  '@puppeteer/browsers@1.9.1(supports-color@7.2.0)':
     dependencies:
-      debug: 4.3.4
-      extract-zip: 2.0.1
+      debug: 4.3.4(supports-color@7.2.0)
+      extract-zip: 2.0.1(supports-color@7.2.0)
       progress: 2.0.3
-      proxy-agent: 6.3.1
+      proxy-agent: 6.3.1(supports-color@7.2.0)
       tar-fs: 3.0.4
       unbzip2-stream: 1.4.3
       yargs: 17.7.2
     transitivePeerDependencies:
       - supports-color
+
+  '@swc/helpers@0.5.18':
+    dependencies:
+      tslib: 2.9.1
 
   '@tootallnate/quickjs-emscripten@0.23.0': {}
 
@@ -2944,21 +2957,20 @@ snapshots:
 
   acorn@7.4.1: {}
 
-  agent-base@7.1.1:
+  agent-base@7.1.1(supports-color@7.2.0):
     dependencies:
-      debug: 4.3.7
+      debug: 4.3.7(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
-
-  algoliasearch-helper@3.22.5(algoliasearch@5.5.3):
-    dependencies:
-      '@algolia/events': 4.0.1
-      algoliasearch: 5.5.3
 
   algoliasearch-helper@3.24.2(algoliasearch@5.20.3):
     dependencies:
       '@algolia/events': 4.0.1
       algoliasearch: 5.20.3
+
+  algoliasearch-helper@4.0.1(algoliasearch@5.5.3):
+    dependencies:
+      algoliasearch: 5.5.3
 
   algoliasearch@4.20.0:
     dependencies:
@@ -3171,12 +3183,12 @@ snapshots:
     dependencies:
       mime-db: 1.53.0
 
-  compression@1.7.4:
+  compression@1.7.4(supports-color@7.2.0):
     dependencies:
       accepts: 1.3.8
       bytes: 3.0.0
       compressible: 2.0.18
-      debug: 2.6.9
+      debug: 2.6.9(supports-color@7.2.0)
       on-headers: 1.0.2
       safe-buffer: 5.1.2
       vary: 1.1.2
@@ -3185,10 +3197,10 @@ snapshots:
 
   concat-map@0.0.1: {}
 
-  connect@3.7.0:
+  connect@3.7.0(supports-color@7.2.0):
     dependencies:
-      debug: 2.6.9
-      finalhandler: 1.1.2
+      debug: 2.6.9(supports-color@7.2.0)
+      finalhandler: 1.1.2(supports-color@7.2.0)
       parseurl: 1.3.3
       utils-merge: 1.0.1
     transitivePeerDependencies:
@@ -3235,17 +3247,23 @@ snapshots:
       bindings: 1.5.0
       node-addon-api: 1.7.2
 
-  debug@2.6.9:
+  debug@2.6.9(supports-color@7.2.0):
     dependencies:
       ms: 2.0.0
+    optionalDependencies:
+      supports-color: 7.2.0
 
-  debug@4.3.4:
+  debug@4.3.4(supports-color@7.2.0):
     dependencies:
       ms: 2.1.2
+    optionalDependencies:
+      supports-color: 7.2.0
 
-  debug@4.3.7:
+  debug@4.3.7(supports-color@7.2.0):
     dependencies:
       ms: 2.1.3
+    optionalDependencies:
+      supports-color: 7.2.0
 
   deepmerge@4.3.1: {}
 
@@ -3426,9 +3444,9 @@ snapshots:
 
   etag@1.8.1: {}
 
-  extract-zip@2.0.1:
+  extract-zip@2.0.1(supports-color@7.2.0):
     dependencies:
-      debug: 4.3.7
+      debug: 4.3.7(supports-color@7.2.0)
       get-stream: 5.2.0
       yauzl: 2.10.0
     optionalDependencies:
@@ -3454,9 +3472,9 @@ snapshots:
     dependencies:
       to-regex-range: 5.0.1
 
-  finalhandler@1.1.2:
+  finalhandler@1.1.2(supports-color@7.2.0):
     dependencies:
-      debug: 2.6.9
+      debug: 2.6.9(supports-color@7.2.0)
       encodeurl: 1.0.2
       escape-html: 1.0.3
       on-finished: 2.3.0
@@ -3497,11 +3515,11 @@ snapshots:
     dependencies:
       pump: 3.0.2
 
-  get-uri@6.0.3:
+  get-uri@6.0.3(supports-color@7.2.0):
     dependencies:
       basic-ftp: 5.0.5
       data-uri-to-buffer: 6.0.2
-      debug: 4.3.7
+      debug: 4.3.7(supports-color@7.2.0)
       fs-extra: 11.2.0
     transitivePeerDependencies:
       - supports-color
@@ -3629,7 +3647,7 @@ snapshots:
     dependencies:
       ejs: 3.1.10
 
-  hexo-renderer-multi-next-markdown-it@0.2.1(typescript@5.6.2):
+  hexo-renderer-multi-next-markdown-it@0.2.1(supports-color@7.2.0)(typescript@5.6.2):
     dependencies:
       deasync-promise: 1.0.1
       frappe-charts: 1.6.2
@@ -3654,7 +3672,7 @@ snapshots:
       markdown-it-toc-and-anchor: 4.2.0
       pangu: 4.0.7
       prismjs: 1.29.0
-      puppeteer: 21.11.0(typescript@5.6.2)
+      puppeteer: 21.11.0(supports-color@7.2.0)(typescript@5.6.2)
     transitivePeerDependencies:
       - bufferutil
       - encoding
@@ -3666,23 +3684,23 @@ snapshots:
     dependencies:
       pug: 3.0.3
 
-  hexo-renderer-stylus@3.0.1:
+  hexo-renderer-stylus@3.0.1(supports-color@7.2.0):
     dependencies:
-      nib: 1.2.0(stylus@0.62.0)
-      stylus: 0.62.0
+      nib: 1.2.0(stylus@0.62.0(supports-color@7.2.0))
+      stylus: 0.62.0(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
-  hexo-server@3.0.0:
+  hexo-server@3.0.0(supports-color@7.2.0):
     dependencies:
       bluebird: 3.7.2
-      compression: 1.7.4
-      connect: 3.7.0
+      compression: 1.7.4(supports-color@7.2.0)
+      connect: 3.7.0(supports-color@7.2.0)
       mime: 3.0.0
-      morgan: 1.10.0
+      morgan: 1.10.0(supports-color@7.2.0)
       open: 8.4.2
       picocolors: 1.1.0
-      serve-static: 1.16.2
+      serve-static: 1.16.2(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -3800,17 +3818,17 @@ snapshots:
       statuses: 2.0.1
       toidentifier: 1.0.1
 
-  http-proxy-agent@7.0.2:
+  http-proxy-agent@7.0.2(supports-color@7.2.0):
     dependencies:
-      agent-base: 7.1.1
-      debug: 4.3.7
+      agent-base: 7.1.1(supports-color@7.2.0)
+      debug: 4.3.7(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
-  https-proxy-agent@7.0.5:
+  https-proxy-agent@7.0.5(supports-color@7.2.0):
     dependencies:
-      agent-base: 7.1.1
-      debug: 4.3.7
+      agent-base: 7.1.1(supports-color@7.2.0)
+      debug: 4.3.7(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -3828,29 +3846,25 @@ snapshots:
 
   inherits@2.0.4: {}
 
+  instantsearch-core@1.0.1(algoliasearch@5.5.3):
+    dependencies:
+      '@swc/helpers': 0.5.18
+      '@types/dom-speech-recognition': 0.0.1
+      algoliasearch-helper: 4.0.1(algoliasearch@5.5.3)
+      search-insights: 2.17.2
+    transitivePeerDependencies:
+      - algoliasearch
+
   instantsearch-ui-components@0.11.1:
     dependencies:
       '@babel/runtime': 7.25.6
 
-  instantsearch-ui-components@0.9.0:
+  instantsearch-ui-components@1.0.1(algoliasearch@5.5.3):
     dependencies:
-      '@babel/runtime': 7.25.6
-
-  instantsearch.js@4.74.1(algoliasearch@5.5.3):
-    dependencies:
-      '@algolia/events': 4.0.1
-      '@types/dom-speech-recognition': 0.0.1
-      '@types/google.maps': 3.58.1
-      '@types/hogan.js': 3.0.5
-      '@types/qs': 6.9.16
-      algoliasearch: 5.5.3
-      algoliasearch-helper: 3.22.5(algoliasearch@5.5.3)
-      hogan.js: 3.0.2
-      htm: 3.1.1
-      instantsearch-ui-components: 0.9.0
-      preact: 10.24.1
-      qs: 6.9.7
-      search-insights: 2.17.2
+      '@swc/helpers': 0.5.18
+      instantsearch-core: 1.0.1(algoliasearch@5.5.3)
+    transitivePeerDependencies:
+      - algoliasearch
 
   instantsearch.js@4.78.0(algoliasearch@5.20.3):
     dependencies:
@@ -3866,6 +3880,20 @@ snapshots:
       instantsearch-ui-components: 0.11.1
       preact: 10.24.1
       qs: 6.9.7
+      search-insights: 2.17.2
+
+  instantsearch.js@5.0.1(algoliasearch@5.5.3):
+    dependencies:
+      '@swc/helpers': 0.5.18
+      '@types/dom-speech-recognition': 0.0.1
+      '@types/google.maps': 3.58.1
+      algoliasearch: 5.5.3
+      algoliasearch-helper: 4.0.1(algoliasearch@5.5.3)
+      htm: 3.1.1
+      instantsearch-core: 1.0.1(algoliasearch@5.5.3)
+      instantsearch-ui-components: 1.0.1(algoliasearch@5.5.3)
+      preact: 10.24.1
+      react: 16.14.0
       search-insights: 2.17.2
 
   ip-address@9.0.5:
@@ -4104,10 +4132,10 @@ snapshots:
 
   moment@2.30.1: {}
 
-  morgan@1.10.0:
+  morgan@1.10.0(supports-color@7.2.0):
     dependencies:
       basic-auth: 2.0.1
-      debug: 2.6.9
+      debug: 2.6.9(supports-color@7.2.0)
       depd: 2.0.0
       on-finished: 2.3.0
       on-headers: 1.0.2
@@ -4136,9 +4164,9 @@ snapshots:
 
   netmask@2.0.2: {}
 
-  nib@1.2.0(stylus@0.62.0):
+  nib@1.2.0(stylus@0.62.0(supports-color@7.2.0)):
     dependencies:
-      stylus: 0.62.0
+      stylus: 0.62.0(supports-color@7.2.0)
 
   no-case@3.0.4:
     dependencies:
@@ -4187,16 +4215,16 @@ snapshots:
       is-docker: 2.2.1
       is-wsl: 2.2.0
 
-  pac-proxy-agent@7.0.2:
+  pac-proxy-agent@7.0.2(supports-color@7.2.0):
     dependencies:
       '@tootallnate/quickjs-emscripten': 0.23.0
-      agent-base: 7.1.1
-      debug: 4.3.7
-      get-uri: 6.0.3
-      http-proxy-agent: 7.0.2
-      https-proxy-agent: 7.0.5
+      agent-base: 7.1.1(supports-color@7.2.0)
+      debug: 4.3.7(supports-color@7.2.0)
+      get-uri: 6.0.3(supports-color@7.2.0)
+      http-proxy-agent: 7.0.2(supports-color@7.2.0)
+      https-proxy-agent: 7.0.5(supports-color@7.2.0)
       pac-resolver: 7.0.1
-      socks-proxy-agent: 8.0.4
+      socks-proxy-agent: 8.0.4(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -4269,16 +4297,16 @@ snapshots:
       object-assign: 4.1.1
       react-is: 16.13.1
 
-  proxy-agent@6.3.1:
+  proxy-agent@6.3.1(supports-color@7.2.0):
     dependencies:
-      agent-base: 7.1.1
-      debug: 4.3.7
-      http-proxy-agent: 7.0.2
-      https-proxy-agent: 7.0.5
+      agent-base: 7.1.1(supports-color@7.2.0)
+      debug: 4.3.7(supports-color@7.2.0)
+      http-proxy-agent: 7.0.2(supports-color@7.2.0)
+      https-proxy-agent: 7.0.5(supports-color@7.2.0)
       lru-cache: 7.18.3
-      pac-proxy-agent: 7.0.2
+      pac-proxy-agent: 7.0.2(supports-color@7.2.0)
       proxy-from-env: 1.1.0
-      socks-proxy-agent: 8.0.4
+      socks-proxy-agent: 8.0.4(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -4356,12 +4384,12 @@ snapshots:
       end-of-stream: 1.4.4
       once: 1.4.0
 
-  puppeteer-core@21.11.0:
+  puppeteer-core@21.11.0(supports-color@7.2.0):
     dependencies:
-      '@puppeteer/browsers': 1.9.1
+      '@puppeteer/browsers': 1.9.1(supports-color@7.2.0)
       chromium-bidi: 0.5.8(devtools-protocol@0.0.1232444)
       cross-fetch: 4.0.0
-      debug: 4.3.4
+      debug: 4.3.4(supports-color@7.2.0)
       devtools-protocol: 0.0.1232444
       ws: 8.16.0
     transitivePeerDependencies:
@@ -4370,11 +4398,11 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  puppeteer@21.11.0(typescript@5.6.2):
+  puppeteer@21.11.0(supports-color@7.2.0)(typescript@5.6.2):
     dependencies:
-      '@puppeteer/browsers': 1.9.1
+      '@puppeteer/browsers': 1.9.1(supports-color@7.2.0)
       cosmiconfig: 9.0.0(typescript@5.6.2)
-      puppeteer-core: 21.11.0
+      puppeteer-core: 21.11.0(supports-color@7.2.0)
     transitivePeerDependencies:
       - bufferutil
       - encoding
@@ -4458,9 +4486,9 @@ snapshots:
 
   search-insights@2.17.2: {}
 
-  send@0.19.0:
+  send@0.19.0(supports-color@7.2.0):
     dependencies:
-      debug: 2.6.9
+      debug: 2.6.9(supports-color@7.2.0)
       depd: 2.0.0
       destroy: 1.2.0
       encodeurl: 1.0.2
@@ -4476,12 +4504,12 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  serve-static@1.16.2:
+  serve-static@1.16.2(supports-color@7.2.0):
     dependencies:
       encodeurl: 2.0.0
       escape-html: 1.0.3
       parseurl: 1.3.3
-      send: 0.19.0
+      send: 0.19.0(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -4504,10 +4532,10 @@ snapshots:
 
   smart-buffer@4.2.0: {}
 
-  socks-proxy-agent@8.0.4:
+  socks-proxy-agent@8.0.4(supports-color@7.2.0):
     dependencies:
-      agent-base: 7.1.1
-      debug: 4.3.7
+      agent-base: 7.1.1(supports-color@7.2.0)
+      debug: 4.3.7(supports-color@7.2.0)
       socks: 2.8.3
     transitivePeerDependencies:
       - supports-color
@@ -4560,10 +4588,10 @@ snapshots:
 
   striptags@3.2.0: {}
 
-  stylus@0.62.0:
+  stylus@0.62.0(supports-color@7.2.0):
     dependencies:
       '@adobe/css-tools': 4.3.3
-      debug: 4.3.7
+      debug: 4.3.7(supports-color@7.2.0)
       glob: 7.2.3
       sax: 1.3.0
       source-map: 0.7.4
@@ -4629,6 +4657,8 @@ snapshots:
   tr46@0.0.3: {}
 
   tslib@2.7.0: {}
+
+  tslib@2.9.1: {}
 
   twikoo@1.6.39: {}
 
