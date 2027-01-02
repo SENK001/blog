@@ -179,7 +179,7 @@ menu:
     archives: /archives/ || list-alt
     categories: /categories/ || th
     tags: /tags/ || tags
-  projects: /projects/ || code
+  projects: /projects/ || sitemap
   about: /about/  || user
   friends: /friends/ || heart
 
